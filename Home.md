@@ -2,8 +2,7 @@ Welcome to the mbench wiki!
 
 ## Quick starting Guide
 ### Install instructions
-Install the compiler and library with `./configure; make install`
-(if using gcc, configure with --disable-avx since gcc does not yet support AVX extensions).
+Install the compiler and library with `./configure; make install`.
 
 ### Compiling and running examples
 Compile the benchmark examples in examples/MESI with
