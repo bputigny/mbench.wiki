@@ -4,7 +4,7 @@ Welcome to the mbench wiki!
 ### Install instructions
 Install the compiler and library with:
 ```shell
-$ ./configure; make install
+$ ./configure && make install
 ```
 
 ### Compiling and running examples
