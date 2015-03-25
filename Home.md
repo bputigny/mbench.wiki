@@ -1,5 +1,3 @@
-Welcome to the mbench wiki!
-
 ## Quick starting Guide
 ### Install instructions
 Install the compiler and library with:
